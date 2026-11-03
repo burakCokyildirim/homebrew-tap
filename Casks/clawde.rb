@@ -1,6 +1,6 @@
 cask "clawde" do
-  version "2.0.8"
-  sha256 "0cd4f383a858ac6cbb208df1929af7b2958514cd63e3915dd8e5252e45a405f7"
+  version "2.0.9"
+  sha256 "4be89c134fba5a2718a524a410f5685ed52d21d3b3fd790a17d0101361b350f8"
 
   url "https://github.com/burakCokyildirim/clawde/releases/download/v#{version}/Clawde-#{version}.zip"
   name "Clawde"
